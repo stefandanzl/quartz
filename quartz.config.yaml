@@ -221,11 +221,8 @@ plugins:
   - source: "@quartz-community/note-properties"
     enabled: true
     options:
-      includeAll: false
-      includedProperties:
-        - description
-        - tags
-        - aliases
+      includeAll: true
+      includedProperties: []
       excludedProperties: []
       hidePropertiesView: false
     order: 5
