@@ -223,7 +223,8 @@ plugins:
     options:
       includeAll: true
       includedProperties: []
-      excludedProperties: []
+      excludedProperties:
+        - modified
       hidePropertiesView: false
     order: 5
     layout:
